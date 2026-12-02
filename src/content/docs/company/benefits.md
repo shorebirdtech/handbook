@@ -14,9 +14,10 @@ manners as we employ people outside of the US.
 
 We are remote by default. Most of the team works from home, all in the US and
 within GMT-5 to GMT-8, with flexible working hours based on location. We also
-have a small office in Palo Alto and are building a concentration of the team
-there: new roles are posted as hybrid, three days a week in the office, unless
-the posting says otherwise. We aspire to eventually hire all over the globe.
+use a co-working space in Palo Alto and are building a concentration of the team
+there: new roles are posted as hybrid, three days a week at the co-working
+space, unless the posting says otherwise. We aspire to eventually hire all over
+the globe.
 
 We do plan for employees to need updates or additions to their home office and
 provide a yearly stipend for this. You can read more on this topic in our
