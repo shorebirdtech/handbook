@@ -16,7 +16,7 @@ updates:
     # time to flag a broken or compromised version first. Security updates
     # bypass the cooldown automatically.
     cooldown:
-      default-days: 5
+      default-days: 7
     groups:
       # Actions are pinned to commit SHAs with the version in a comment;
       # Dependabot bumps both together.
@@ -31,10 +31,10 @@ updates:
     labels:
       - "dependencies"
     cooldown:
-      default-days: 5
+      default-days: 7
       semver-major-days: 14
       semver-minor-days: 7
-      semver-patch-days: 3
+      semver-patch-days: 7
     groups:
       # Minor/patch only, so a major arrives as its own PR instead of riding
       # along in the group. A single incompatible major (e.g. typescript 7 vs
