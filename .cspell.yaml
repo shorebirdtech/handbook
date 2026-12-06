@@ -41,8 +41,8 @@ words:
   - fsqs
   - github
   - headshot
-  - hickson
   - hotfixes
+  - hickson
   - iban
   - incentivized
   - inclusivity
@@ -72,4 +72,5 @@ words:
   - vessa
   - whistleblower
   - xcarchive
+ignoreWords:
   - standup
