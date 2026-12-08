@@ -70,14 +70,17 @@ The default retention period for data types is as follows (adjustable based on
 business and legal needs):
 
 - **Financial Records**: 7 years
-- **Customer Data**: Retained as long as customer relationship exists + at least
-  30 days to allow the customer to bring their account back into good standing
+- **Customer Data**: Retained while the customer's account exists. Customers
+  delete their own accounts, organizations, apps and releases; deletion takes
+  effect immediately, and deleted files remain recoverable by Shorebird for
+  about two weeks
 - **Personal Data (PII)**: Retained as specified by data protection regulations
   (e.g., GDPR) or until the purpose for its collection has been fulfilled
 - **Intellectual Property (IP)**: Retained for the duration of the IP's legal
   protection or until no longer required by the organization
 - **Security Logs**: Minimum of 1 year, maximum of 5 years
-- **Backup Data**: Retained for 1 year and then securely deleted or overwritten.
+- **Backup Data**: Production database backups are retained for 14 days and
+  then deleted automatically.
 
 ### Data Disposal and Deletion
 
