@@ -71,8 +71,8 @@ operational failures. This process includes:
 
 ### Log Retention and Storage
 
-Security and audit logs will be retained for a minimum of 12 months.
-Operational application logs are retained for 30 days.
+Security and audit logs will be retained for a minimum of 12 months. Operational
+application logs are retained for 30 days.
 
 Logs must be stored in secure locations, using encryption and access control
 mechanisms to protect them from unauthorized access or tampering. They must be

@@ -97,9 +97,8 @@ ensure system integrity.
 ### Data Recovery Plan
 
 - AlloyDB (Production Database)
-  - Backup Method: Automated daily backups and continuous backups
-    (point-in-time recovery) configured in Google Cloud, each retained for 14
-    days.
+  - Backup Method: Automated daily backups and continuous backups (point-in-time
+    recovery) configured in Google Cloud, each retained for 14 days.
   - Restore Process: One-click restore via Google Cloud Console.
   - Documentation:
     [Google Cloud - AlloyDB Data Backup and Recovery Overview](https://cloud.google.com/alloydb/docs/backup/overview)

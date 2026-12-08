@@ -79,8 +79,8 @@ business and legal needs):
 - **Intellectual Property (IP)**: Retained for the duration of the IP's legal
   protection or until no longer required by the organization
 - **Security Logs**: Minimum of 1 year, maximum of 5 years
-- **Backup Data**: Production database backups are retained for 14 days and
-  then deleted automatically.
+- **Backup Data**: Production database backups are retained for 14 days and then
+  deleted automatically.
 
 ### Data Disposal and Deletion
 
