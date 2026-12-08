@@ -72,15 +72,18 @@ business and legal needs):
 - **Financial Records**: 7 years
 - **Customer Data**: Retained while the customer's account exists. Customers
   delete their own accounts, organizations, apps and releases; deletion takes
-  effect immediately, and deleted files remain recoverable by Shorebird for
-  about two weeks
+  effect immediately. Deleted database rows remain in database backups for up to
+  14 days, and deleted files remain recoverable by Shorebird for up to about two
+  weeks. Records needed for billing and security (usage counts, audit logs) are
+  kept after deletion for the periods stated for those records
 - **Personal Data (PII)**: Retained as specified by data protection regulations
   (e.g., GDPR) or until the purpose for its collection has been fulfilled
 - **Intellectual Property (IP)**: Retained for the duration of the IP's legal
   protection or until no longer required by the organization
 - **Security Logs**: Minimum of 1 year, maximum of 5 years
 - **Backup Data**: Production database backups are retained for 14 days and then
-  deleted automatically.
+  deleted automatically. One-off exports and other backups are deleted once the
+  purpose they were made for is served.
 
 ### Data Disposal and Deletion
 
