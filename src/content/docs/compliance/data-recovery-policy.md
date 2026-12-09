@@ -97,20 +97,22 @@ ensure system integrity.
 ### Data Recovery Plan
 
 - AlloyDB (Production Database)
-  - Backup Method: Automated continuous backups configured in Google Cloud, kept
-    14 days in the database's region. Each night a full export of the database
-    is also written to a storage bucket in a second region and a separate Google
-    Cloud project, where it is kept 30 days under a locked retention policy, so
-    no one can delete or overwrite it before then.
-  - Restore Process: One-click restore via Google Cloud Console. If the
-    database's region or its backups are lost, a new database is created in
-    another region and the newest nightly export is imported into it.
+  - Backup Method: Daily automated backups and continuous backup (point-in-time
+    recovery), each kept 14 days in the database's region. Each night a full
+    export of the database is also written to a storage bucket in a second
+    region and a separate Google Cloud project, under a locked retention policy,
+    so no export can be deleted or replaced before it is 30 days old.
+  - Restore Process: Restore from a backup or a point in time into a new cluster
+    via the Google Cloud Console. If the region or its backups are lost, or the
+    data needed is older than 14 days, a new database is created in another
+    region and a nightly export is imported into it.
   - Documentation:
-    [Google Cloud - AlloyDB Data Backup and Recovery Overview](https://cloud.google.com/alloydb/docs/backup/overview),
-    [Google Cloud - Import a SQL file into AlloyDB](https://cloud.google.com/alloydb/docs/import-sql-file)
-  - Recovery Time Objective (RTO): < 1 hour from the automated backups; < 24
-    hours from the nightly export, if the region or its backups are lost
-  - Recovery Point Objective (RPO): ≤ 24 hours
+    [Google Cloud - AlloyDB Data Backup and Recovery Overview](https://docs.cloud.google.com/alloydb/docs/backup/overview),
+    [Google Cloud - Import a SQL file into AlloyDB](https://docs.cloud.google.com/alloydb/docs/import-sql-file)
+  - Recovery Time Objective (RTO), to a restored database: < 1 hour from the
+    automated backups; < 24 hours from a nightly export
+  - Recovery Point Objective (RPO): ≤ 24 hours from the automated backups; ≤ 48
+    hours from the nightly exports, one missed night included
 - Cloud Storage (Patches & Artifacts)
   - Backup Method: Object versioning is enabled. No delete permissions granted;
     data is immutable

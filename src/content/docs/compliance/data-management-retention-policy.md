@@ -77,7 +77,8 @@ business and legal needs):
 - **Intellectual Property (IP)**: Retained for the duration of the IP's legal
   protection or until no longer required by the organization
 - **Security Logs**: Minimum of 1 year, maximum of 5 years
-- **Backup Data**: Retained for 1 year and then securely deleted or overwritten.
+- **Backup Data**: Retained for the period the Data Recovery Policy sets for
+  each system, and then securely deleted or overwritten.
 
 ### Data Disposal and Deletion
 
