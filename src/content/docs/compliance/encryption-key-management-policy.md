@@ -23,7 +23,7 @@ everything from encryption standards to key lifecycle management.
 
 ### Encryption
 
-All sensitive data is encrypted with TLS 1.2 or higher when transmitted over
+All sensitive data is encrypted with TLS 1.3 or higher when transmitted over
 untrusted networks. For data at rest, AES-256 or equivalent encryption is used
 for sensitive data storage.
 
