@@ -98,7 +98,9 @@ ensure system integrity.
 
 - AlloyDB (Production Database)
   - Backup Method: Automated daily backups and continuous backups (point-in-time
-    recovery) configured in Google Cloud, each retained for 14 days.
+    recovery) configured in Google Cloud, each retained for 14 days. A nightly
+    export to a separate region (us-east1) is retained for 30 days, locked so
+    that no one can delete it sooner.
   - Restore Process: One-click restore via Google Cloud Console.
   - Documentation:
     [Google Cloud - AlloyDB Data Backup and Recovery Overview](https://cloud.google.com/alloydb/docs/backup/overview)
