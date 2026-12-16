@@ -89,7 +89,7 @@ ensure system integrity.
 
 | System        | Priority | Data Type                          | Source of Truth | Notes                                                 |
 | ------------- | -------- | ---------------------------------- | --------------- | ----------------------------------------------------- |
-| AlloyDB       | High     | Production Customer Data           | Yes             | Backups are automated via Google Cloud                |
+| AlloyDB       | High     | Production Customer Data           | Yes             | Automated backups, plus a nightly off-region copy     |
 | Cloud Storage | Medium   | Customer Build Artifacts & Patches | Yes             | Cached by Cloudflare and backed up by Google Cloud    |
 | BigQuery      | Medium   | Aggregated Logs                    | No              | Cached in Redis, non-critical                         |
 | Redis         | Low      | Cache                              | No              | Can be regenerated if needed from AlloyDB & Big Query |
@@ -99,13 +99,19 @@ ensure system integrity.
 - AlloyDB (Production Database)
   - Backup Method: Automated daily backups and continuous backups (point-in-time
     recovery) configured in Google Cloud, each retained for 14 days. A nightly
-    export to a separate region (us-east1) is retained for 30 days, locked so
-    that no one can delete it sooner.
-  - Restore Process: One-click restore via Google Cloud Console.
+    export to a separate region (us-east1) and a separate Google Cloud project
+    is retained for 30 days, locked so that no one can delete it sooner.
+  - Restore Process: Restore from a backup or a point in time into a new cluster
+    via the Google Cloud Console. If the region or its backups are lost, or the
+    data needed is older than 14 days, a new database is created in another
+    region and a nightly export is imported into it.
   - Documentation:
-    [Google Cloud - AlloyDB Data Backup and Recovery Overview](https://cloud.google.com/alloydb/docs/backup/overview)
-  - Recovery Time Objective (RTO): < 1 hour
-  - Recovery Point Objective (RPO): ≤ 24 hours
+    [Google Cloud - AlloyDB Data Backup and Recovery Overview](https://docs.cloud.google.com/alloydb/docs/backup/overview),
+    [Google Cloud - Import a SQL file into AlloyDB](https://docs.cloud.google.com/alloydb/docs/import-sql-file)
+  - Recovery Time Objective (RTO), to a restored database: < 1 hour from the
+    automated backups; < 24 hours from a nightly export
+  - Recovery Point Objective (RPO): ≤ 24 hours from the automated backups; ≤ 48
+    hours from the nightly exports, one missed night included
 - Cloud Storage (Patches & Artifacts)
   - Backup Method: Object versioning and soft delete are enabled. An overwritten
     or deleted object remains recoverable for about two weeks.
