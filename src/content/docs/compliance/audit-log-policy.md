@@ -23,7 +23,10 @@ remediate any security incidents that occur on the platform.
 
    c. Any changes to a user's privileges
 
-   d. Major application lifecycle events (crashes, startup, shutdown)
+   Application lifecycle events (crashes, startup, shutdown) are operational
+   logs, not audit logs. They are retained as the
+   [Logging and Monitoring Policy](/compliance/logging-monitoring-policy/)
+   states for operational application logs.
 
 2. All logs must be securely transmitted from the production system to a
    dedicated tamper evident audit log datastore.
