@@ -73,8 +73,8 @@ operational failures. This process includes:
 
 Application audit events, database connection and audit logs, and cloud
 administrative activity logs will be retained for a minimum of 12 months. Cloud
-data-access audit logs and operational application logs are retained for 30
-days.
+data-access audit logs and operational application logs, including routine
+service start, stop and crash records, are retained for 30 days.
 
 Logs must be stored in secure locations, using encryption and access control
 mechanisms to protect them from unauthorized access or tampering. They must be
