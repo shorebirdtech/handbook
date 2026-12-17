@@ -23,8 +23,8 @@ remediate any security incidents that occur on the platform.
 
    c. Any changes to a user's privileges
 
-   Application lifecycle events (crashes, startup, shutdown) are operational
-   logs, not audit logs. They are retained as the
+   When one of Shorebird's own servers starts, stops or crashes, that is an
+   operational log, not an audit log. It is retained as the
    [Logging and Monitoring Policy](/compliance/logging-monitoring-policy/)
    states for operational application logs.
 
