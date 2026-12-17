@@ -23,13 +23,15 @@ remediate any security incidents that occur on the platform.
 
    c. Any changes to a user's privileges
 
-   When one of Shorebird's own servers starts, stops or crashes, that is an
-   operational log, not an audit log. It is retained as the
-   [Logging and Monitoring Policy](/compliance/logging-monitoring-policy/)
-   states for operational application logs.
+   Start, stop and crash records from Shorebird's own application services are
+   operational logs, not audit logs. A security related event that occurs at the
+   same time is still logged under this statement.
 
-2. All logs must be securely transmitted from the production system to a
-   dedicated tamper evident audit log datastore.
+2. An audit record of each security related event in statement 1 must be
+   securely transmitted from the production system to a dedicated tamper evident
+   audit log datastore. Other logs, including copies used for alerting, are
+   retained as the
+   [Logging & Monitoring Policy](/compliance/logging-monitoring-policy/) states.
 
 3. The dedicated audit log datastore must have sufficient storage capacity to
    retain audit logs for at minimum of 12 calendar months.
