@@ -23,7 +23,10 @@ remediate any security incidents that occur on the platform.
 
    c. Any changes to a user's privileges
 
-   d. Major application lifecycle events (crashes, startup, shutdown)
+   When one of Shorebird's own servers starts, stops or crashes, that is an
+   operational log, not an audit log. It is retained as the
+   [Logging and Monitoring Policy](/compliance/logging-monitoring-policy/)
+   states for operational application logs.
 
 2. All logs must be securely transmitted from the production system to a
    dedicated tamper evident audit log datastore.
