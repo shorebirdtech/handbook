@@ -73,12 +73,13 @@ operational failures. This process includes:
 
 Application audit events, database connection and audit logs, and cloud
 administrative activity logs will be retained for a minimum of 12 months. Cloud
-data-access audit logs and operational application logs, including routine
-service start, stop and crash records, are retained for 30 days.
+data-access audit logs and operational application logs, including start, stop
+and crash records from Shorebird's own application services, are retained for 30
+days.
 
-Logs must be stored in secure locations, using encryption and access control
-mechanisms to protect them from unauthorized access or tampering. They must be
-protected from modification or deletion.
+Logs must be securely transmitted and stored in secure locations, using
+encryption and access control mechanisms to protect them from unauthorized
+access or tampering. They must be protected from modification or deletion.
 
 The retention policy will be reviewed periodically to ensure compliance with
 changes in regulatory or business requirements.
