@@ -24,8 +24,11 @@ everything from encryption standards to key lifecycle management.
 ### Encryption
 
 All sensitive data is encrypted with TLS 1.3 or higher when transmitted over
-untrusted networks. For data at rest, AES-256 or equivalent encryption is used
-for sensitive data storage.
+untrusted networks, with one exception: the hosts that customers' apps contact
+to check for and download patches (`api.shorebird.dev` and the patch download
+hosts) also accept TLS 1.2, so that devices running Android 9 and older, which
+don't support TLS 1.3, keep receiving patches. For data at rest, AES-256 or
+equivalent encryption is used for sensitive data storage.
 
 Only secure, industry-recognized encryption algorithms (e.g., AES, RSA, TLS) are
 used and deprecated algorithms are prohibited.
