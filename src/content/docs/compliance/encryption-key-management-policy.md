@@ -24,13 +24,14 @@ everything from encryption standards to key lifecycle management.
 ### Encryption
 
 All sensitive data is encrypted with TLS 1.2 or higher when transmitted over
-untrusted networks. Signing in and the signed-in web apps (the console and the
-sign-in service) require TLS 1.3. The API, patch checks and patch downloads also
-accept TLS 1.2, because older Android phones can't use TLS 1.3; patches are
-signed and verified on the device, so their integrity doesn't rest on TLS.
-Public websites that have no sign-in use their hosting provider's TLS settings.
-For data at rest, AES-256 or equivalent encryption is used for sensitive data
-storage.
+untrusted networks. All sign-in flows and the signed-in web apps (the console
+and the sign-in service) require TLS 1.3. The API host, which also serves patch
+checks, and the patch download hosts also accept TLS 1.2, because Android
+versions before 10 don't use TLS 1.3 by default. Patches are checked against a
+hash on the device, and customers who enable patch signing also get signature
+verification that doesn't depend on TLS. Public websites that have no sign-in
+and carry no sensitive data use their hosting provider's TLS settings. For data
+at rest, AES-256 or equivalent encryption is used for sensitive data storage.
 
 Only secure, industry-recognized encryption algorithms (e.g., AES, RSA, TLS) are
 used and deprecated algorithms are prohibited.
