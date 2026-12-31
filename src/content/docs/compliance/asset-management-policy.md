@@ -86,8 +86,9 @@ All critical and important assets must be regularly monitored for suspicious
 activity, with alerts set for unauthorized access or anomalies.
 
 Specific controls are implemented for mobile devices and remote working
-arrangements. Mobile device management (MDM) solutions are used to secure and
-manage assets.
+arrangements. Company machines run the Oneleet agent, which periodically checks
+security settings such as the firewall, screen lock and disk encryption, and
+reports them centrally.
 
 Regular updates and security patches must be applied to all assets to address
 vulnerabilities. Asset owners are responsible for ensuring timely patching and
